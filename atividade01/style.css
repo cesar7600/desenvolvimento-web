@@ -1,0 +1,21 @@
+ h1 {
+color: #805151;
+}
+p1{
+    color: #333131;
+}
+img{
+    width: 500px
+}
+a{
+    background-color: blue;
+    color:azure
+     padding: 5px;
+    text-decoration : none;
+}
+
+a:haver {
+    background-color: white;
+    color:darkblue;
+    outline: 1px solid dodgerblue
+}
